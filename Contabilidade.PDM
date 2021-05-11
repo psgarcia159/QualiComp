@@ -1,0 +1,504 @@
+[Root]
+Most Recent Package=QualiCont112005
+
+
+[Package|Standard Setup Package 1|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=D:\Sistemas\Instalacoes\Sistema Administrativo Financeiro\QualiCont
+
+[Package|Standard Setup Package 1|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Standard Setup Package 1|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Standard Setup Package 1|Files Found]
+Cabecalho.rpt=D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\Cabecalho.rpt
+ImagemFundo1024.jpg=D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo1024.jpg
+
+[Package|Standard Setup Package 1|Files Released]
+
+[Package|Standard Setup Package 1|Missing Dependency Information]
+C:\WINNT\system32\DBImage.ocx=
+C:\WINNT\system32\craxddrt.dll=
+C:\WINNT\system32\craxdrt.dll=
+C:\WINNT\system32\crviewer.dll=
+C:\Program Files\Common Files\System\ado\msado25.tlb=
+C:\WINNT\system32\XARRAY32.OCX=
+C:\WINNT\system32\HP32V301.DLL=
+
+[Package|Standard Setup Package 1|Out-of-Date Dependency Information]
+C:\WINNT\system32\scrrun.dll=
+
+[Package|Standard Setup Package 1|Files Added]
+cabecalho.rpt=
+relbalanceteexercicio.rpt=
+relbalanceteanalitico.rpt=
+relconflancamentos.rpt=
+relbalanco.rpt=
+relrazaoanalitico.rpt=
+relmapafechamento.rpt=
+reldiariogeral.rpt=
+imagemfundo800.jpg=
+imagemfundo640.jpg=
+imagemfundo1024.jpg=
+
+[Package|Standard Setup Package 1|Files Removed]
+
+[Package|Standard Setup Package 1|Files In Project]
+C:\WINNT\system32\Msvbvm60.dll=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINNT\system32\HP32V301.DLL=Yes
+C:\WINNT\system32\MSRDO20.DLL=Yes
+C:\WINNT\system32\RDOCURS.DLL=Yes
+C:\WINNT\system32\XARRAY32.OCX=Yes
+C:\Program Files\Common Files\System\ado\msado25.tlb=Yes
+C:\WINNT\system32\MSBIND.DLL=Yes
+C:\WINNT\system32\MSSTDFMT.DLL=Yes
+C:\WINNT\system32\scrrun.dll=Yes
+C:\WINNT\system32\msvcrt.dll=Yes
+C:\WINNT\system32\xadb7.ocx=Yes
+C:\WINNT\system32\crviewer.dll=Yes
+C:\WINNT\system32\craxdrt.dll=Yes
+C:\WINNT\system32\craxddrt.dll=Yes
+C:\Program Files\Common Files\Microsoft Shared\DAO\dao360.dll=Yes
+C:\WINNT\system32\msjet40.dll=Yes
+C:\WINNT\system32\msjter40.dll=Yes
+C:\WINNT\system32\msjint40.dll=Yes
+C:\WINNT\system32\vbajet32.dll=Yes
+C:\WINNT\system32\expsrv.dll=Yes
+C:\WINNT\system32\mswstr10.dll=Yes
+C:\WINNT\system32\mswdat10.dll=Yes
+C:\WINNT\system32\msrd2x40.dll=Yes
+C:\WINNT\system32\msrd3x40.dll=Yes
+C:\WINNT\system32\msrepl40.dll=Yes
+C:\WINNT\system32\msjtes40.dll=Yes
+C:\WINNT\system32\VB5DB.DLL=Yes
+C:\WINNT\system32\Comdlg32.ocx=Yes
+C:\WINNT\system32\COMCTL32.OCX=Yes
+C:\WINNT\system32\THREED32.OCX=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MFC40.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=Yes
+C:\WINNT\system32\SYSINFO.OCX=Yes
+C:\WINNT\system32\DBLIST32.OCX=Yes
+C:\WINNT\system32\MSDATGRD.OCX=Yes
+C:\WINNT\system32\MSADODC.OCX=Yes
+C:\WINNT\system32\MSDATLST.OCX=Yes
+C:\WINNT\system32\MSMASK32.OCX=Yes
+C:\WINNT\system32\TABCTL32.OCX=Yes
+C:\WINNT\system32\MSRDC20.OCX=Yes
+C:\WINNT\system32\tdbg7.ocx=Yes
+C:\WINNT\system32\tdbgpp7.dll=Yes
+C:\WINNT\system32\todg7.ocx=Yes
+C:\WINNT\system32\todgub7.dll=Yes
+C:\WINNT\system32\MSCOMCT2.OCX=Yes
+C:\WINNT\system32\Comct332.ocx=Yes
+C:\WINNT\system32\DBImage.ocx=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINNT\system32\VB6STKIT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\QualiCont.exe=Yes
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\Cabecalho.rpt=Yes
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanceteExercicio.rpt=Yes
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanceteAnalitico.rpt=Yes
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelConfLancamentos.rpt=Yes
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanco.rpt=Yes
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelRazaoAnalitico.rpt=Yes
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelMapaFechamento.rpt=Yes
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelDiarioGeral.rpt=Yes
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo800.jpg=Yes
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo640.jpg=Yes
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo1024.jpg=Yes
+
+[Package|Standard Setup Package 1|Configure Registry Files]
+Applicable=No
+
+[Package|Standard Setup Package 1|Configure Remote Servers]
+Applicable=No
+
+[Package|Standard Setup Package 1|Install Locations]
+D:\Sistemas Administrativos Financeiro\QualiCont\Fontes\QualiCont.exe=$(AppPath)
+C:\WINNT\system32\Msvbvm60.dll=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\HP32V301.DLL=$(WinSysPath)
+C:\WINNT\system32\MSRDO20.DLL=$(WinSysPath)
+C:\WINNT\system32\RDOCURS.DLL=$(WinSysPath)
+C:\WINNT\system32\XARRAY32.OCX=$(WinSysPath)
+C:\Program Files\Common Files\System\ado\msado25.tlb=$(WinSysPath)
+C:\WINNT\system32\MSBIND.DLL=$(WinSysPath)
+C:\WINNT\system32\MSSTDFMT.DLL=$(WinSysPath)
+C:\WINNT\system32\scrrun.dll=$(WinSysPath)
+C:\WINNT\system32\msvcrt.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\xadb7.ocx=$(WinSysPath)
+C:\WINNT\system32\crviewer.dll=$(WinSysPath)
+C:\WINNT\system32\craxdrt.dll=$(WinSysPath)
+C:\WINNT\system32\craxddrt.dll=$(WinSysPath)
+C:\Program Files\Common Files\Microsoft Shared\DAO\dao360.dll=$(MSDAOPath)
+C:\WINNT\system32\msjet40.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\msjter40.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\msjint40.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\vbajet32.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\expsrv.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\mswstr10.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\mswdat10.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\msrd2x40.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\msrd3x40.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\msrepl40.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\msjtes40.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\VB5DB.DLL=$(WinSysPath)
+C:\WINNT\system32\Comdlg32.ocx=$(WinSysPath)
+C:\WINNT\system32\COMCTL32.OCX=$(WinSysPath)
+C:\WINNT\system32\THREED32.OCX=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MFC40.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\SYSINFO.OCX=$(WinSysPath)
+C:\WINNT\system32\DBLIST32.OCX=$(WinSysPath)
+C:\WINNT\system32\MSDATGRD.OCX=$(WinSysPath)
+C:\WINNT\system32\MSADODC.OCX=$(WinSysPath)
+C:\WINNT\system32\MSDATLST.OCX=$(WinSysPath)
+C:\WINNT\system32\MSMASK32.OCX=$(WinSysPath)
+C:\WINNT\system32\TABCTL32.OCX=$(WinSysPath)
+C:\WINNT\system32\MSRDC20.OCX=$(WinSysPath)
+C:\WINNT\system32\tdbg7.ocx=$(WinSysPath)
+C:\WINNT\system32\tdbgpp7.dll=$(WinSysPath)
+C:\WINNT\system32\todg7.ocx=$(WinSysPath)
+C:\WINNT\system32\todgub7.dll=$(WinSysPath)
+C:\WINNT\system32\MSCOMCT2.OCX=$(WinSysPath)
+C:\WINNT\system32\Comct332.ocx=$(WinSysPath)
+C:\WINNT\system32\DBImage.ocx=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINNT\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+D:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\Cabecalho.rpt=$(AppPath)\Relatorios
+D:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanceteExercicio.rpt=$(AppPath)\Relatorios
+D:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanceteAnalitico.rpt=$(AppPath)\Relatorios
+D:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelConfLancamentos.rpt=$(AppPath)\Relatorios
+D:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanco.rpt=$(AppPath)\Relatorios
+D:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelRazaoAnalitico.rpt=$(AppPath)\Relatorios
+D:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelMapaFechamento.rpt=$(AppPath)\Relatorios
+D:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelDiarioGeral.rpt=$(AppPath)\Relatorios
+D:\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo800.jpg=$(AppPath)
+D:\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo640.jpg=$(AppPath)
+D:\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo1024.jpg=$(AppPath)
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\QualiCont.exe=$(AppPath)
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\Cabecalho.rpt=$(AppPath)\Relatorios
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanceteExercicio.rpt=$(AppPath)\Relatorios
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanceteAnalitico.rpt=$(AppPath)\Relatorios
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelConfLancamentos.rpt=$(AppPath)\Relatorios
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanco.rpt=$(AppPath)\Relatorios
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelRazaoAnalitico.rpt=$(AppPath)\Relatorios
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelMapaFechamento.rpt=$(AppPath)\Relatorios
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelDiarioGeral.rpt=$(AppPath)\Relatorios
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo800.jpg=$(AppPath)
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo640.jpg=$(AppPath)
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo1024.jpg=$(AppPath)
+
+[Package|Standard Setup Package 1|Configure Shared Files]
+Applicable=Yes
+D:\Sistemas Administrativos Financeiro\QualiCont\Fontes\QualiCont.exe=No
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=No
+D:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\Cabecalho.rpt=No
+D:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanceteExercicio.rpt=No
+D:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanceteAnalitico.rpt=No
+D:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelConfLancamentos.rpt=No
+D:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanco.rpt=No
+D:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelRazaoAnalitico.rpt=No
+D:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelMapaFechamento.rpt=No
+D:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelDiarioGeral.rpt=No
+D:\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo800.jpg=No
+D:\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo640.jpg=No
+D:\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo1024.jpg=No
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\QualiCont.exe=No
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\Cabecalho.rpt=No
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanceteExercicio.rpt=No
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanceteAnalitico.rpt=No
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelConfLancamentos.rpt=No
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanco.rpt=No
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelRazaoAnalitico.rpt=No
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelMapaFechamento.rpt=No
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelDiarioGeral.rpt=No
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo800.jpg=No
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo640.jpg=No
+D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo1024.jpg=No
+
+[Package|Standard Setup Package 1|Distribution]
+Type=single
+Size=
+Title=QualiCont
+
+[Package|Standard Setup Package 1|IconGroups]
+Group0=QualiCont
+PrivateGroup0=-1
+Parent0=$(Programs)
+
+[Package|Standard Setup Package 1|QualiCont]
+Icon1=QualiCont.exe
+Title1=QualiCont
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Standard Setup Package 1|Package]
+PackageFolder=D:\Sistemas\Instalacoes\Sistema Administrativo Financeiro\QualiCont
+ProjectFolder=D:\Sistemas\Sistemas Administrativos Financeiro\QualiCont\Fontes
+ServerSideCab=
+File1=D:\Sistemas\Instalacoes\Sistema Administrativo Financeiro\QualiCont\setup.exe
+File2=D:\Sistemas\Instalacoes\Sistema Administrativo Financeiro\QualiCont\Setup.Lst
+File3=D:\Sistemas\Instalacoes\Sistema Administrativo Financeiro\QualiCont\QualiCont.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|QualiCont112005|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=U:\Instalacoes\Sistema Administrativo Financeiro\QualiCont112005
+
+[Package|QualiCont112005|Configure DAO ISAMs]
+Applicable=No
+
+[Package|QualiCont112005|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|QualiCont112005|Files Found]
+
+[Package|QualiCont112005|Files Released]
+
+[Package|QualiCont112005|Missing Dependency Information]
+
+[Package|QualiCont112005|Out-of-Date Dependency Information]
+C:\WINDOWS\system32\tdbgpp7.dll=
+C:\WINDOWS\system32\tdbg7.ocx=
+C:\WINDOWS\system32\scrrun.dll=
+
+[Package|QualiCont112005|Files Added]
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelRazaoAnaliticoLivro.rpt=
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\Cabecalho.rpt=
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\Cópia de RelDiarioGeralLivro.rpt=
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\ModeloRelatorio.rpt=
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanceteAnalitico.rpt=
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanceteExercicio.rpt=
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanco.rpt=
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelCCGerencial.rpt=
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelConfLancamentos.rpt=
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelDiarioGeral.rpt=
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelDiarioGeralLivro.rpt=
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelLog.rpt=
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelMapaFechamento.rpt=
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelRazaoAnalitico.rpt=
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\QualiAdmFin.ini=
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo640.jpg=
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo800.jpg=
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo1024.jpg=
+
+[Package|QualiCont112005|Files Removed]
+
+[Package|QualiCont112005|Files In Project]
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\QualiCont.exe=Yes
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINDOWS\system32\HP32V301.DLL=Yes
+C:\WINDOWS\system32\xarray32.ocx=Yes
+C:\Arquivos de programas\Arquivos comuns\System\ado\msado25.tlb=Yes
+C:\WINDOWS\system32\MSBIND.DLL=Yes
+C:\WINDOWS\system32\MSSTDFMT.DLL=Yes
+C:\WINDOWS\system32\scrrun.dll=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT.DLL=Yes
+C:\WINDOWS\system32\crviewer.dll=Yes
+C:\WINDOWS\system32\craxdrt.dll=Yes
+C:\Arquivos de programas\Seagate Software\Report Designer Component\craxddrt.dll=Yes
+C:\WINDOWS\system32\IMPLODE.DLL=Yes
+C:\WINDOWS\system32\Crpaig80.dll=Yes
+C:\WINDOWS\system32\mfc42.dll=Yes
+C:\WINDOWS\system32\sscsdk80.dll=Yes
+C:\WINDOWS\system32\pg32conv.dll=Yes
+C:\WINDOWS\system32\P2smon.dll=Yes
+C:\WINDOWS\system32\comdlg32.ocx=Yes
+C:\WINDOWS\system32\COMCTL32.OCX=Yes
+C:\WINDOWS\system32\THREED32.OCX=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MFC40.DLL=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=Yes
+C:\WINDOWS\system32\SYSINFO.OCX=Yes
+C:\WINDOWS\system32\DBLIST32.OCX=Yes
+C:\WINDOWS\system32\MSDATGRD.OCX=Yes
+C:\WINDOWS\system32\MSADODC.OCX=Yes
+C:\WINDOWS\system32\MSDATLST.OCX=Yes
+C:\WINDOWS\system32\MSMASK32.OCX=Yes
+C:\WINDOWS\system32\TABCTL32.OCX=Yes
+C:\WINDOWS\system32\MSRDC20.OCX=Yes
+C:\WINDOWS\system32\MSRDO20.DLL=Yes
+C:\WINDOWS\system32\RDOCURS.DLL=Yes
+C:\WINDOWS\system32\tdbg7.ocx=Yes
+C:\WINDOWS\system32\tdbgpp7.dll=Yes
+C:\WINDOWS\system32\todg7.ocx=Yes
+C:\WINDOWS\system32\todgub7.dll=Yes
+C:\WINDOWS\system32\MSCOMCT2.OCX=Yes
+C:\WINDOWS\system32\DBImage.ocx=Yes
+C:\WINDOWS\system32\RICHTX32.OCX=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelRazaoAnaliticoLivro.rpt=Yes
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\Cabecalho.rpt=Yes
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\Cópia de RelDiarioGeralLivro.rpt=Yes
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\ModeloRelatorio.rpt=Yes
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanceteAnalitico.rpt=Yes
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanceteExercicio.rpt=Yes
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanco.rpt=Yes
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelCCGerencial.rpt=Yes
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelConfLancamentos.rpt=Yes
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelDiarioGeral.rpt=Yes
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelDiarioGeralLivro.rpt=Yes
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelLog.rpt=Yes
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelMapaFechamento.rpt=Yes
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelRazaoAnalitico.rpt=Yes
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\QualiAdmFin.ini=Yes
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo640.jpg=Yes
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo800.jpg=Yes
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo1024.jpg=Yes
+
+[Package|QualiCont112005|Configure Registry Files]
+Applicable=No
+
+[Package|QualiCont112005|Configure Remote Servers]
+Applicable=No
+
+[Package|QualiCont112005|Install Locations]
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\QualiCont.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\HP32V301.DLL=$(WinSysPath)
+C:\WINDOWS\system32\xarray32.ocx=$(WinSysPath)
+C:\Arquivos de programas\Arquivos comuns\System\ado\msado25.tlb=$(WinSysPath)
+C:\WINDOWS\system32\MSBIND.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSSTDFMT.DLL=$(WinSysPath)
+C:\WINDOWS\system32\scrrun.dll=$(WinSysPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\crviewer.dll=$(WinSysPath)
+C:\WINDOWS\system32\craxdrt.dll=$(WinSysPath)
+C:\Arquivos de programas\Seagate Software\Report Designer Component\craxddrt.dll=$(WinSysPath)
+C:\WINDOWS\system32\IMPLODE.DLL=$(WinSysPath)
+C:\WINDOWS\system32\Crpaig80.dll=$(WinSysPath)
+C:\WINDOWS\system32\mfc42.dll=$(WinSysPath)
+C:\WINDOWS\system32\sscsdk80.dll=$(WinSysPath)
+C:\WINDOWS\system32\pg32conv.dll=$(AppPath)
+C:\WINDOWS\system32\P2smon.dll=$(WinSysPath)
+C:\WINDOWS\system32\comdlg32.ocx=$(WinSysPath)
+C:\WINDOWS\system32\COMCTL32.OCX=$(WinSysPath)
+C:\WINDOWS\system32\THREED32.OCX=$(WinSysPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MFC40.DLL=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\SYSINFO.OCX=$(WinSysPath)
+C:\WINDOWS\system32\DBLIST32.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSDATGRD.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSADODC.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSDATLST.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSMASK32.OCX=$(WinSysPath)
+C:\WINDOWS\system32\TABCTL32.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSRDC20.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSRDO20.DLL=$(WinSysPath)
+C:\WINDOWS\system32\RDOCURS.DLL=$(WinSysPath)
+C:\WINDOWS\system32\tdbg7.ocx=$(WinSysPath)
+C:\WINDOWS\system32\tdbgpp7.dll=$(WinSysPath)
+C:\WINDOWS\system32\todg7.ocx=$(WinSysPath)
+C:\WINDOWS\system32\todgub7.dll=$(WinSysPath)
+C:\WINDOWS\system32\MSCOMCT2.OCX=$(WinSysPath)
+C:\WINDOWS\system32\DBImage.ocx=$(WinSysPath)
+C:\WINDOWS\system32\RICHTX32.OCX=$(WinSysPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelRazaoAnaliticoLivro.rpt=$(AppPath)\Relatorios
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\Cabecalho.rpt=$(AppPath)\Relatorios
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\Cópia de RelDiarioGeralLivro.rpt=$(AppPath)\Relatorios
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\ModeloRelatorio.rpt=$(AppPath)\Relatorios
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanceteAnalitico.rpt=$(AppPath)\Relatorios
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanceteExercicio.rpt=$(AppPath)\Relatorios
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanco.rpt=$(AppPath)\Relatorios
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelCCGerencial.rpt=$(AppPath)\Relatorios
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelConfLancamentos.rpt=$(AppPath)\Relatorios
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelDiarioGeral.rpt=$(AppPath)\Relatorios
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelDiarioGeralLivro.rpt=$(AppPath)\Relatorios
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelLog.rpt=$(AppPath)\Relatorios
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelMapaFechamento.rpt=$(AppPath)\Relatorios
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelRazaoAnalitico.rpt=$(AppPath)\Relatorios
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\QualiAdmFin.ini=$(AppPath)
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo640.jpg=$(AppPath)
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo800.jpg=$(AppPath)
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo1024.jpg=$(AppPath)
+
+[Package|QualiCont112005|Configure Shared Files]
+Applicable=Yes
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\QualiCont.exe=No
+C:\WINDOWS\system32\pg32conv.dll=No
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=No
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelRazaoAnaliticoLivro.rpt=No
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\Cabecalho.rpt=No
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\Cópia de RelDiarioGeralLivro.rpt=No
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\ModeloRelatorio.rpt=No
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanceteAnalitico.rpt=No
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanceteExercicio.rpt=No
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelBalanco.rpt=No
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelCCGerencial.rpt=No
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelConfLancamentos.rpt=No
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelDiarioGeral.rpt=No
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelDiarioGeralLivro.rpt=No
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelLog.rpt=No
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelMapaFechamento.rpt=No
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\Relatorios\RelRazaoAnalitico.rpt=No
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\QualiAdmFin.ini=No
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo640.jpg=No
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo800.jpg=No
+U:\Sistemas Administrativos Financeiro\QualiCont\Fontes\ImagemFundo1024.jpg=No
+
+[Package|QualiCont112005|Distribution]
+Type=single
+Size=
+Title=QualiCont
+
+[Package|QualiCont112005|IconGroups]
+Group0=QualiCont
+PrivateGroup0=-1
+Parent0=$(Programs)
+
+[Package|QualiCont112005|QualiCont]
+Icon1=QualiCont.exe
+Title1=QualiCont
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|QualiCont112005|Package]
+PackageFolder=U:\Instalacoes\Sistema Administrativo Financeiro\QualiCont112005
+ProjectFolder=U:\Sistemas Administrativos Financeiro\QualiCont\Fontes
+ServerSideCab=
+File1=U:\Instalacoes\Sistema Administrativo Financeiro\QualiCont112005\setup.exe
+File2=U:\Instalacoes\Sistema Administrativo Financeiro\QualiCont112005\Setup.Lst
+File3=U:\Instalacoes\Sistema Administrativo Financeiro\QualiCont112005\QualiCont.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
