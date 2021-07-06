@@ -1538,7 +1538,7 @@ Private Sub CboAlmoxarifado_Change()
         XGT_SQL = "SELECT * FROM ConsGENMateriais WHERE cere_cd_Pcr='" & XFL_ALMOXARIFADO & "'"
         xLocalDescricao = "Material"
         subCarregaDadosNV Adodc1, "", "mate_tx_NomeBase", "", XGT_SQL
-        SubHabilitaBotoes
+        subHabilitaBotoes
         filtra_especial = True
         subTelaValoresGlobais "G"
         PRIMEIRAVEZ = True
@@ -1638,7 +1638,7 @@ Private Sub CmdExcluir_Click()
     End If
     XLO_EXISTE.Close
     
-    SubDesabilitaBotoes
+    subDesabilitaBotoes
     
     If MsgBox("Confirma Remoção do Registro ?", vbYesNo + vbCritical + vbDefaultButton2, "CUIDADO") = vbYes Then 'Confirma exclusão
        Conexao.BeginTrans
@@ -1653,7 +1653,7 @@ Private Sub CmdExcluir_Click()
        End If
     End If
     
-    SubHabilitaBotoes
+    subHabilitaBotoes
     TDBGrid1.Enabled = True
     TDBGrid1.SetFocus
     TDBGrid1.Col = 0
@@ -1726,9 +1726,9 @@ End Sub
 
 'impressão da listagem
 Private Sub cmdImprimir_Click()
-    SubDesabilitaBotoes
+    subDesabilitaBotoes
     Call subImprimeListagemGRID(1, TDBGrid1.PrintInfo, "Listagem de Unidade de Materiais")
-    SubHabilitaBotoes
+    subHabilitaBotoes
 End Sub
 
 'Larissa 11/02/09
@@ -1743,7 +1743,7 @@ Private Sub CmdInventario_Click()
     Dim x As Integer
         
     'Desabilita a tela de Materiais
-    SubDesabilitaBotoes
+    subDesabilitaBotoes
     TDBGrid1.Enabled = False
     
     VetorCampos = Array("CodEstoque", "mate_cd_Reduzido", "mate_tx_NomeGenerico", "slma_bl_inventario")
@@ -1795,7 +1795,7 @@ End Sub
 'Seleção de filtro
 Private Sub cmdSelecao_Click()
     Dim Fil As Integer
-    SubDesabilitaBotoes
+    subDesabilitaBotoes
     cmdSelecao.Enabled = False
     Set Formulario = TelaMateriais
     subTelaValoresGlobais "P"
@@ -1808,13 +1808,13 @@ Private Sub cmdSelecao_Click()
         subrecarregadadosNV Adodc1, "", FRM_ORDEM, "", FRM_FILTROATUAL
         ContFil = Fil
     End If
-    SubHabilitaBotoes
+    subHabilitaBotoes
     TDBGrid1.SetFocus
 End Sub
 
 Private Sub CmdCancelarInventario_Click()
     PanInventario.Visible = False
-    SubHabilitaBotoes
+    subHabilitaBotoes
     TDBGrid1.Enabled = True
 End Sub
 
@@ -1912,20 +1912,20 @@ Private Sub Form_Unload(Cancel As Integer)
     subManutencaoJanelasAtivas "R", "TelaMateriais"
 End Sub
 'habilitação de botões
-Private Sub SubHabilitaBotoes()
+Private Sub subHabilitaBotoes()
     CmdInserir.Enabled = True
     
     If Not FunTabelaVazia(Adodc1) Then
         CmdAlterar.Enabled = True
         CmdExcluir.Enabled = True
-        Cmdimprimir.Enabled = True
+        CmdImprimir.Enabled = True
         CmdOrdem.Enabled = True
         cboLocalizar.Enabled = True
         CmdInventario.Enabled = True
     Else
         CmdAlterar.Enabled = False
         CmdExcluir.Enabled = False
-        Cmdimprimir.Enabled = False
+        CmdImprimir.Enabled = False
         CmdOrdem.Enabled = False
         cboLocalizar.Enabled = False
         CmdInventario.Enabled = False
@@ -1942,7 +1942,7 @@ Private Sub SubHabilitaBotoes()
 End Sub
 'aciona tela de ordenação de registros
 Private Sub CmdOrdem_Click()
-    SubDesabilitaBotoes
+    subDesabilitaBotoes
     
     Set Formulario = TelaMateriais
     
@@ -1951,7 +1951,7 @@ Private Sub CmdOrdem_Click()
     TelaOrdem.Show 1
     MdiPrincipal.MousePointer = vbDefault
     subTelaValoresGlobais "G"
-    SubHabilitaBotoes
+    subHabilitaBotoes
     lblLocalizar.Caption = "Localizar " & xLocalDescricao & ":"
     
     If InStr(1, xLocalCampo, ",") > 0 Then
@@ -1975,7 +1975,7 @@ Private Sub CmdInserir_Click()
     Chave = -1
     XInserir = "I"
     cboLocalizar.Text = ""
-    SubDesabilitaBotoes
+    subDesabilitaBotoes
     MdiPrincipal.MousePointer = vbHourglass
     FrmMateriais.XFL_ALMOXARIFADO = XFL_ALMOXARIFADO
     FrmMateriais.Show 1
@@ -1986,15 +1986,15 @@ Private Sub CmdInserir_Click()
         cboLocalizar.BoundText = Chave
         If Not IsNull(cboLocalizar.SelectedItem) Then Adodc1.Recordset.Bookmark = cboLocalizar.SelectedItem
     End If
-    SubHabilitaBotoes
+    subHabilitaBotoes
 End Sub
 'desabilita botões
-Private Sub SubDesabilitaBotoes()
+Private Sub subDesabilitaBotoes()
     CmdInserir.Enabled = False
     CmdAlterar.Enabled = False
     CmdExcluir.Enabled = False
     CmdSair.Enabled = False
-    Cmdimprimir.Enabled = False
+    CmdImprimir.Enabled = False
     CmdOrdem.Enabled = False
     CmdInventario.Enabled = False
 End Sub
@@ -2004,7 +2004,7 @@ Private Sub CmdAlterar_Click()
     Chave = Adodc1.Recordset.Fields("mate_cd_reduzido")
     XInserir = "A"
     xChave = Adodc1.Recordset.Bookmark
-    SubDesabilitaBotoes
+    subDesabilitaBotoes
     MdiPrincipal.MousePointer = vbHourglass
     FrmMateriais.XFL_ALMOXARIFADO = XFL_ALMOXARIFADO
     FrmMateriais.Show 1
@@ -2012,7 +2012,7 @@ Private Sub CmdAlterar_Click()
     subrecarregadadosNV Adodc1, "", FRM_ORDEM, "", FRM_FILTROATUAL
     cboLocalizar.BoundText = Chave
     If Not IsNull(cboLocalizar.SelectedItem) Then Adodc1.Recordset.Bookmark = cboLocalizar.SelectedItem
-    SubHabilitaBotoes
+    subHabilitaBotoes
 End Sub
 
 Private Sub TDBGrid1_FormatText(ByVal ColIndex As Integer, Value As Variant, Bookmark As Variant)
@@ -2030,5 +2030,5 @@ Private Sub TDBGrid1_MouseUp(Button As Integer, Shift As Integer, x As Single, y
         FunExecutaFiltro Adodc1, Formulario, x
         subTelaValoresGlobais "G"
     End If
-    SubHabilitaBotoes
+    subHabilitaBotoes
 End Sub

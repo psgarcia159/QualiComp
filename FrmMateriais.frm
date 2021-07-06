@@ -398,6 +398,23 @@ Begin VB.Form FrmMateriais
             TabIndex        =   69
             Top             =   5400
             Width           =   9075
+            Begin VB.CheckBox chkErgonomico 
+               Caption         =   "Ergonömico"
+               BeginProperty Font 
+                  Name            =   "MS Sans Serif"
+                  Size            =   8.25
+                  Charset         =   0
+                  Weight          =   700
+                  Underline       =   0   'False
+                  Italic          =   0   'False
+                  Strikethrough   =   0   'False
+               EndProperty
+               Height          =   255
+               Left            =   4680
+               TabIndex        =   88
+               Top             =   600
+               Width           =   1935
+            End
             Begin VB.Frame Frame4 
                Height          =   420
                Left            =   2040
@@ -2096,7 +2113,7 @@ Private Sub CmdAlterarUnidade_Click()
         End If
         
         XFT_UNIDADE = "A"
-        SubDesabilitaBotoes
+        subDesabilitaBotoes
         TabMateriais.Enabled = False
         CmdGravar.Enabled = False
         CmdDesistir.Enabled = False
@@ -2120,7 +2137,7 @@ Private Sub CmdAlterarUnidade_Click()
 End Sub
 
 'Desabilita botoes de unidades
-Sub SubDesabilitaBotoes()
+Sub subDesabilitaBotoes()
     CmdInserirUnidade.Enabled = False
     CmdAlterarUnidade.Enabled = False
     cmdExcluirUnidade.Enabled = False
@@ -2231,7 +2248,7 @@ Private Sub CmdConfirmarUnidade_Click()
     PanCadUnidade.Visible = False
     
     If VFX_UNIDADE(0, 0) <> Empty Then
-        SubHabilitaBotoes
+        subHabilitaBotoes
     Else
         CmdInserirUnidade.Enabled = True
     End If
@@ -2265,7 +2282,7 @@ Private Sub CmdExcluirUnidade_Click()
             Exit Sub
         End If
         
-        SubDesabilitaBotoes
+        subDesabilitaBotoes
         TDBGrid1.Enabled = False
         
         If TDBGrid1.Columns("Situacao").Text <> "E" Then
@@ -2282,7 +2299,7 @@ Private Sub CmdExcluirUnidade_Click()
         
         TDBGrid1.Enabled = True
         TDBGrid1.Update
-        SubHabilitaBotoes
+        subHabilitaBotoes
     End If
     Exit Sub
     
@@ -2334,7 +2351,7 @@ Function funChecaUnidade(XLL_CODIGOMATERIAL As Long, _
 End Function
 
 'habilita botoes de uinidade
-Sub SubHabilitaBotoes()
+Sub subHabilitaBotoes()
     CmdInserirUnidade.Enabled = True
     CmdAlterarUnidade.Enabled = True
     CmdUnidadeControle.Enabled = True
@@ -2353,7 +2370,7 @@ End Sub
 'Preparar Insercao da unidade padrão
 Private Sub CmdInserirUnidade_Click()
     XFT_UNIDADE = "I"
-    SubDesabilitaBotoes
+    subDesabilitaBotoes
     PanCadUnidade.Visible = True
     PanCadUnidade.Enabled = True
     TxtUnidade.Enabled = True
@@ -2452,7 +2469,7 @@ Private Sub CmdSairUnidade_Click()
     CmdGravar.Enabled = True
     CmdDesistir.Enabled = True
     TDBGrid1.Enabled = True
-    SubHabilitaBotoes
+    subHabilitaBotoes
     TDBGrid1.SetFocus
     Exit Sub
 End Sub
@@ -2519,12 +2536,12 @@ Private Sub Form_Load()
         XFL_CODIGOMATERIAL = Chave
         subPrepararInsercao
         subDesabHabCampos False
-        SubHabilitaBotoes
+        subHabilitaBotoes
     ElseIf XInserir = "A" Then
         Me.Caption = Me.Caption & " - Alteração"
         XFL_CODIGOMATERIAL = Chave
         subPreencheCampos
-        SubHabilitaBotoes
+        subHabilitaBotoes
     End If
     
     If (PControleOrcamentoObra) Then
@@ -2663,6 +2680,12 @@ Sub subPreencheCampos()
         OptServicoEspNao.Value = True
     End If
     
+    If XFO_MATERIAIS!mate_tx_ergonomico = 1 Then
+        chkErgonomico.Value = Checked
+    Else
+        chkErgonomico.Value = Unchecked
+    End If
+
     subAlimentaGrid Chave
     'MskCategoria.Enabled = False
     'CboCategoria.Enabled = False
@@ -2729,6 +2752,12 @@ Private Sub CmdGravar_Click()
     XFO_MATERIAIS!cate_cd_Categoria = FunNulo(DatCategorias.Recordset!cate_cd_Categoria.Value)
     XFO_MATERIAIS!mate_tx_lembrete = funNull(txtLembrete.Text)
     XFO_MATERIAIS!raat_cd_ramoatividade = funNull(CboRamoAtv.BoundText)
+    
+    If chkErgonomico.Value = Checked Then
+        XFO_MATERIAIS!mate_tx_ergonomico = "1"
+    Else
+        XFO_MATERIAIS!mate_tx_ergonomico = "0"
+    End If
     
     'Inclusão dos campos por Filipe Roger 29/10/2015
     XFO_MATERIAIS!mate_vl_ValorReferencia = funNull(TxtValorReferencia.Text)
