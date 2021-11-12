@@ -19,15 +19,15 @@ Begin VB.Form TelaContratos
    ScaleWidth      =   12600
    WindowState     =   2  'Maximized
    Begin Threed.SSPanel PanContratos 
-      Height          =   7305
-      Left            =   600
+      Height          =   7785
+      Left            =   2040
       TabIndex        =   9
-      Top             =   5640
+      Top             =   2880
       Visible         =   0   'False
-      Width           =   10455
+      Width           =   11175
       _Version        =   65536
-      _ExtentX        =   18441
-      _ExtentY        =   12885
+      _ExtentX        =   19711
+      _ExtentY        =   13732
       _StockProps     =   15
       Caption         =   " Cadastro de Contratos"
       ForeColor       =   16711680
@@ -45,13 +45,13 @@ Begin VB.Form TelaContratos
       BevelInner      =   1
       Alignment       =   0
       Begin TabDlg.SSTab ssDadosContrato 
-         Height          =   6135
-         Left            =   240
+         Height          =   6615
+         Left            =   120
          TabIndex        =   16
-         Top             =   450
-         Width           =   9960
-         _ExtentX        =   17568
-         _ExtentY        =   10821
+         Top             =   480
+         Width           =   10080
+         _ExtentX        =   17780
+         _ExtentY        =   11668
          _Version        =   393216
          TabHeight       =   520
          BackColor       =   -2147483648
@@ -89,31 +89,35 @@ Begin VB.Form TelaContratos
          Tab(0).Control(9).Enabled=   0   'False
          Tab(0).Control(10)=   "LblObservacao"
          Tab(0).Control(10).Enabled=   0   'False
-         Tab(0).Control(11)=   "TxtArquivoBM"
+         Tab(0).Control(11)=   "Label12"
          Tab(0).Control(11).Enabled=   0   'False
-         Tab(0).Control(12)=   "dtpBaseReajuste"
+         Tab(0).Control(12)=   "TxtArquivoBM"
          Tab(0).Control(12).Enabled=   0   'False
-         Tab(0).Control(13)=   "CboFornecedor"
+         Tab(0).Control(13)=   "dtpBaseReajuste"
          Tab(0).Control(13).Enabled=   0   'False
-         Tab(0).Control(14)=   "PanDatas"
+         Tab(0).Control(14)=   "CboFornecedor"
          Tab(0).Control(14).Enabled=   0   'False
-         Tab(0).Control(15)=   "CmdVisualizar"
+         Tab(0).Control(15)=   "PanDatas"
          Tab(0).Control(15).Enabled=   0   'False
-         Tab(0).Control(16)=   "CmdProcurar"
+         Tab(0).Control(16)=   "CmdVisualizar"
          Tab(0).Control(16).Enabled=   0   'False
-         Tab(0).Control(17)=   "TxtContrato"
+         Tab(0).Control(17)=   "CmdProcurar"
          Tab(0).Control(17).Enabled=   0   'False
-         Tab(0).Control(18)=   "TxtProposta"
+         Tab(0).Control(18)=   "TxtContrato"
          Tab(0).Control(18).Enabled=   0   'False
-         Tab(0).Control(19)=   "TxtDescricao"
+         Tab(0).Control(19)=   "TxtProposta"
          Tab(0).Control(19).Enabled=   0   'False
-         Tab(0).Control(20)=   "txtValor"
+         Tab(0).Control(20)=   "TxtDescricao"
          Tab(0).Control(20).Enabled=   0   'False
-         Tab(0).Control(21)=   "Frame1"
+         Tab(0).Control(21)=   "txtValor"
          Tab(0).Control(21).Enabled=   0   'False
-         Tab(0).Control(22)=   "TxtObservacao"
+         Tab(0).Control(22)=   "Frame1"
          Tab(0).Control(22).Enabled=   0   'False
-         Tab(0).ControlCount=   23
+         Tab(0).Control(23)=   "TxtObservacao"
+         Tab(0).Control(23).Enabled=   0   'False
+         Tab(0).Control(24)=   "txtPrazoVencimento"
+         Tab(0).Control(24).Enabled=   0   'False
+         Tab(0).ControlCount=   25
          TabCaption(1)   =   "Aditivos"
          TabPicture(1)   =   "TelaContratos.frx":001C
          Tab(1).ControlEnabled=   0   'False
@@ -146,6 +150,13 @@ Begin VB.Form TelaContratos
          Tab(2).Control(7)=   "CmdInserirReajuste"
          Tab(2).Control(8)=   "CmdExcluirReajuste"
          Tab(2).ControlCount=   9
+         Begin VB.TextBox txtPrazoVencimento 
+            Height          =   285
+            Left            =   1920
+            TabIndex        =   73
+            Top             =   5280
+            Width           =   1815
+         End
          Begin VB.TextBox TxtObservacao 
             Height          =   1620
             Left            =   1920
@@ -160,12 +171,12 @@ Begin VB.Form TelaContratos
             Height          =   375
             Left            =   1920
             TabIndex        =   66
-            Top             =   5160
+            Top             =   5520
             Width           =   3135
             Begin VB.OptionButton OptInativo 
                Caption         =   "Inativo"
                Height          =   255
-               Left            =   960
+               Left            =   1080
                TabIndex        =   68
                Top             =   120
                Width           =   1095
@@ -295,9 +306,9 @@ Begin VB.Form TelaContratos
          Begin VB.CommandButton CmdProcurar 
             Caption         =   "Procurar..."
             Height          =   375
-            Left            =   7650
+            Left            =   7680
             TabIndex        =   18
-            Top             =   5640
+            Top             =   6120
             Width           =   1000
          End
          Begin VB.CommandButton CmdVisualizar 
@@ -305,7 +316,7 @@ Begin VB.Form TelaContratos
             Height          =   375
             Left            =   8760
             TabIndex        =   17
-            Top             =   5640
+            Top             =   6120
             Width           =   1000
          End
          Begin TrueDBGrid70.TDBGrid tdbgAditivo 
@@ -517,7 +528,7 @@ Begin VB.Form TelaContratos
                _Version        =   393216
                CheckBox        =   -1  'True
                DateIsNull      =   -1  'True
-               Format          =   105054209
+               Format          =   116457473
                CurrentDate     =   37603
             End
             Begin MSComCtl2.DTPicker DtpInicio 
@@ -530,7 +541,7 @@ Begin VB.Form TelaContratos
                _ExtentY        =   556
                _Version        =   393216
                CheckBox        =   -1  'True
-               Format          =   105054209
+               Format          =   116457473
                CurrentDate     =   37603
             End
             Begin VB.Label LblInicio 
@@ -612,7 +623,7 @@ Begin VB.Form TelaContratos
             _Version        =   393216
             CheckBox        =   -1  'True
             DateIsNull      =   -1  'True
-            Format          =   105054209
+            Format          =   116457473
             CurrentDate     =   37603
          End
          Begin MSComCtl2.DTPicker dtpInicioAditivo 
@@ -626,7 +637,7 @@ Begin VB.Form TelaContratos
             _Version        =   393216
             CheckBox        =   -1  'True
             DateIsNull      =   -1  'True
-            Format          =   105054209
+            Format          =   116457473
             CurrentDate     =   37603
          End
          Begin TrueDBGrid70.TDBGrid tdbgReajustes 
@@ -767,7 +778,7 @@ Begin VB.Form TelaContratos
             _Version        =   393216
             CheckBox        =   -1  'True
             DateIsNull      =   -1  'True
-            Format          =   105054209
+            Format          =   116457473
             CurrentDate     =   37603
          End
          Begin MSComCtl2.DTPicker dtpBaseReajuste 
@@ -781,7 +792,7 @@ Begin VB.Form TelaContratos
             _Version        =   393216
             CheckBox        =   -1  'True
             DateIsNull      =   -1  'True
-            Format          =   105054209
+            Format          =   116457473
             CurrentDate     =   37603
          End
          Begin Threed.SSPanel TxtArquivoBM 
@@ -790,7 +801,7 @@ Begin VB.Form TelaContratos
             Height          =   375
             Left            =   1920
             TabIndex        =   45
-            Top             =   5640
+            Top             =   6120
             Width           =   5655
             _Version        =   65536
             _ExtentX        =   9966
@@ -810,6 +821,24 @@ Begin VB.Form TelaContratos
             BevelOuter      =   1
             BevelInner      =   1
             Alignment       =   1
+         End
+         Begin VB.Label Label12 
+            Alignment       =   1  'Right Justify
+            Caption         =   "Prazo Vencimento:"
+            BeginProperty Font 
+               Name            =   "MS Sans Serif"
+               Size            =   8.25
+               Charset         =   0
+               Weight          =   700
+               Underline       =   0   'False
+               Italic          =   0   'False
+               Strikethrough   =   0   'False
+            EndProperty
+            Height          =   375
+            Left            =   120
+            TabIndex        =   72
+            Top             =   5280
+            Width           =   1695
          End
          Begin VB.Label LblObservacao 
             Alignment       =   1  'Right Justify
@@ -844,11 +873,11 @@ Begin VB.Form TelaContratos
             Height          =   255
             Left            =   1080
             TabIndex        =   65
-            Top             =   5280
+            Top             =   5640
             Width           =   795
          End
          Begin VB.Label Label1 
-            Alignment       =   1  'Right Justify
+            Alignment       =   2  'Center
             Caption         =   "Valor Contrato:"
             BeginProperty Font 
                Name            =   "MS Sans Serif"
@@ -1117,7 +1146,7 @@ Begin VB.Form TelaContratos
             Height          =   255
             Left            =   1080
             TabIndex        =   46
-            Top             =   5640
+            Top             =   6120
             Width           =   795
          End
       End
@@ -1136,7 +1165,7 @@ Begin VB.Form TelaContratos
          Height          =   330
          Left            =   8160
          TabIndex        =   13
-         Top             =   6720
+         Top             =   7200
          Width           =   975
       End
       Begin VB.CommandButton CmdCancelar 
@@ -1151,15 +1180,15 @@ Begin VB.Form TelaContratos
             Strikethrough   =   0   'False
          EndProperty
          Height          =   330
-         Left            =   9230
+         Left            =   9240
          TabIndex        =   14
-         Top             =   6720
+         Top             =   7200
          Width           =   975
       End
       Begin MSAdodcLib.Adodc DatFornecedor 
          Height          =   330
          Left            =   1560
-         Top             =   6720
+         Top             =   7200
          Visible         =   0   'False
          Width           =   1200
          _ExtentX        =   2117
@@ -1205,7 +1234,7 @@ Begin VB.Form TelaContratos
       End
       Begin MSComDlg.CommonDialog DlgAbrirFigura 
          Left            =   120
-         Top             =   6720
+         Top             =   7080
          _ExtentX        =   847
          _ExtentY        =   847
          _Version        =   393216
@@ -1217,7 +1246,7 @@ Begin VB.Form TelaContratos
       Height          =   3690
       Left            =   0
       TabIndex        =   11
-      Top             =   15
+      Top             =   120
       Width           =   9285
       _ExtentX        =   16378
       _ExtentY        =   6509
@@ -1834,7 +1863,7 @@ Dim errLoop As ADODB.Error
 Dim StrError As String
 
 Dim XLF_PERCENTISS As Double    'Armazena o % de iss default cadastrado na tabela de empresas
-'*****************************************************************************************
+'****************************  *************************************************************
 'Variaveis que guardarão valores específicos de cada formulário
 Dim PRIMEIRAVEZ As Boolean
 
@@ -2104,7 +2133,7 @@ Private Sub cboLocalizar_MouseUp(Button As Integer, Shift As Integer, x As Singl
 End Sub
 
 Private Sub ChkVencidos_Click()
-    CarregaGrid
+    CARREGAGRID
 End Sub
 
 Private Sub CmdAditivos_Click()
@@ -2135,6 +2164,7 @@ Private Sub CmdAlterar_Click()
     DtpInicio.Value = FunNulo(Adodc1.Recordset.Fields("cocm_dt_inicio"))
     DtpFim.Value = FunNulo(Adodc1.Recordset.Fields("cocm_dt_fim"))
     dtpBaseReajuste = FunNulo(Adodc1.Recordset.Fields("cocm_dt_baseReajuste"))
+    txtPrazoVencimento.Text = IIf(Not IsNull(Adodc1.Recordset.Fields("cocm_nr_PrazoVenc")), Adodc1.Recordset.Fields("cocm_nr_PrazoVenc"), 0)
     If IsNull(Adodc1.Recordset.Fields("cocm_bl_Status")) Or Adodc1.Recordset.Fields("cocm_bl_Status") = "ATIVO" Then
         'OptAtivo.Value = True
         OptAtivo.Value = True
@@ -2227,7 +2257,10 @@ Private Sub CmdConfirmar_Click()
     MsgBox "O preenchimento do Valor é obrigatório.", vbCritical + vbOKOnly, "ATENÇÃO"
     Exit Sub
   End If
-    
+  If txtPrazoVencimento.Text = "" Then
+    MsgBox "O preenchimento do Prazo do vencimento é obrigatório.", vbCritical + vbOKOnly, "ATENÇÃO"
+    Exit Sub
+  End If
    If Not Adodc1.Recordset.EOF Then
     Adodc1.Recordset.MoveFirst
    End If
@@ -2266,6 +2299,7 @@ Private Sub CmdConfirmar_Click()
        XLO_RS!focl_cd_forncli = CboFornecedor.BoundText
        XLO_RS!empr_cd_empresa = Str(PCodEmpresa)
        XLO_RS!cocm_dt_baseReajuste = IIf(IsDate(dtpBaseReajuste.Value), Format(dtpBaseReajuste.Value, "dd/MM/yyyy"), Null)
+       XLO_RS!cocm_nr_PrazoVenc = txtPrazoVencimento.Text
        If OptAtivo.Value = True Then
           XLO_RS!cocm_bl_Status = 1
        Else
@@ -2330,6 +2364,7 @@ Private Sub CmdConfirmar_Click()
         XLO_RS!focl_cd_forncli = CboFornecedor.BoundText
         XLO_RS!empr_cd_empresa = Str(PCodEmpresa)
         XLO_RS!cocm_dt_baseReajuste = IIf(IsDate(dtpBaseReajuste.Value), dtpBaseReajuste.Value, Null)
+        XLO_RS!cocm_nr_PrazoVenc = txtPrazoVencimento.Text
         If OptAtivo.Value = True Then
             XLO_RS!cocm_bl_Status = 1
         Else
@@ -2819,6 +2854,8 @@ Private Sub CmdInserir_Click()
     PanContratos.Left = (TDBGrid1.Width - PanContratos.Width) / 2
     PanContratos.Caption = " Inserção de Contratos"
     PanContratos.Visible = True
+    txtPrazoVencimento.Visible = True
+    txtPrazoVencimento.Enabled = True
     
     TxtContrato.Text = ""
     TxtProposta.Text = ""
@@ -2834,6 +2871,8 @@ Private Sub CmdInserir_Click()
     CmdExcluiAditivo.Enabled = True
     lblReajusteAcumulado.Caption = "0,00%"
     TxtArquivoBM.Caption = ""
+    txtPrazoVencimento.Text = ""
+    
     
     'subLimpaVetor VFO_ADITIVOS, tdbgAditivo
     subLimpaVetor VFO_REAJUSTES, tdbgReajustes
@@ -3006,7 +3045,7 @@ Private Sub Form_Load()
     XGT_SQL = "SELECT recc_dt_reajuste, recc_vl_reajuste FROM ReajustesContratosCOMP WHERE cocm_cd_Codigo = -1"
     subCarregaVetor XGT_SQL, Array("recc_dt_reajuste", "recc_vl_reajuste"), VFO_REAJUSTES, tdbgReajustes
     
-    CarregaGrid
+    CARREGAGRID
     'subCarregaDadosNV Adodc1, "", "cocm_tx_descricao", "", "SELECT * FROM ConsCOMContratosCOMP WHERE empr_cd_empresa = " & PCodEmpresa & " AND Vencido =  " & IIf(ChkVencidos.Value = 1, "Vencido", "'Sim'")
     'subConectarControleDadosNV DatFornecedor, "SELECT * FROM ConsGENFornCli WHERE focl_tx_classe = 'F' and empr_cd_empresa = " & PCodEmpresa & " and focl_tx_Tipo = 'J' ORDER BY focl_tx_razaosocial ", Estatico
     
@@ -3034,7 +3073,7 @@ Private Sub Form_Load()
     
 End Sub
 
-Private Sub CarregaGrid()
+Private Sub CARREGAGRID()
 
     FRM_FILTROORIG = "SELECT * FROM ConsCOMContratosCOMP WHERE empr_cd_empresa = " & PCodEmpresa & " AND Vencido =  " & IIf(ChkVencidos.Value = 1, "Vencido", "'Não'")
     
@@ -3044,6 +3083,10 @@ End Sub
 
 Private Sub Form_Unload(Cancel As Integer)
     subManutencaoJanelasAtivas "R", "TelaContratos"
+End Sub
+
+Private Sub Text1_Change()
+
 End Sub
 
 Private Sub TxtValorAditivo_KeyPress(KeyAscii As Integer)

@@ -1,8 +1,8 @@
 VERSION 5.00
-Object = "{F9043C88-F6F2-101A-A3C9-08002B2F49FB}#1.2#0"; "COMDLG32.OCX"
-Object = "{6B7E6392-850A-101B-AFC0-4210102A8DA7}#1.3#0"; "COMCTL32.OCX"
+Object = "{F9043C88-F6F2-101A-A3C9-08002B2F49FB}#1.2#0"; "comdlg32.ocx"
+Object = "{6B7E6392-850A-101B-AFC0-4210102A8DA7}#1.3#0"; "comctl32.ocx"
 Object = "{0BA686C6-F7D3-101A-993E-0000C0EF6F5E}#1.0#0"; "THREED32.OCX"
-Object = "{6FBA474E-43AC-11CE-9A0E-00AA0062BB4C}#1.0#0"; "SYSINFO.OCX"
+Object = "{6FBA474E-43AC-11CE-9A0E-00AA0062BB4C}#1.0#0"; "sysinfo.ocx"
 Begin VB.MDIForm MdiPrincipal 
    BackColor       =   &H8000000F&
    Caption         =   "Compras"
@@ -32,7 +32,6 @@ Begin VB.MDIForm MdiPrincipal
       BeginProperty Buttons {0713E452-850A-101B-AFC0-4210102A8DA7} 
          NumButtons      =   11
          BeginProperty Button1 {0713F354-850A-101B-AFC0-4210102A8DA7} 
-            Key             =   ""
             Object.Tag             =   ""
             Style           =   3
             MixedState      =   -1  'True
@@ -56,7 +55,6 @@ Begin VB.MDIForm MdiPrincipal
             ImageIndex      =   10
          EndProperty
          BeginProperty Button5 {0713F354-850A-101B-AFC0-4210102A8DA7} 
-            Key             =   ""
             Object.Tag             =   ""
             Style           =   3
             MixedState      =   -1  'True
@@ -68,7 +66,6 @@ Begin VB.MDIForm MdiPrincipal
             ImageIndex      =   9
          EndProperty
          BeginProperty Button7 {0713F354-850A-101B-AFC0-4210102A8DA7} 
-            Key             =   ""
             Object.Tag             =   ""
             Style           =   3
          EndProperty
@@ -79,7 +76,6 @@ Begin VB.MDIForm MdiPrincipal
             ImageIndex      =   12
          EndProperty
          BeginProperty Button9 {0713F354-850A-101B-AFC0-4210102A8DA7} 
-            Key             =   ""
             Object.Tag             =   ""
             Style           =   3
             MixedState      =   -1  'True
@@ -158,16 +154,12 @@ Begin VB.MDIForm MdiPrincipal
          BeginProperty Panel1 {0713E89F-850A-101B-AFC0-4210102A8DA7} 
             Object.Width           =   10585
             MinWidth        =   10585
-            TextSave        =   ""
-            Key             =   ""
             Object.Tag             =   ""
             Object.ToolTipText     =   "Mensagens do Sistema"
          EndProperty
          BeginProperty Panel2 {0713E89F-850A-101B-AFC0-4210102A8DA7} 
             Object.Width           =   3069
             MinWidth        =   3069
-            TextSave        =   ""
-            Key             =   ""
             Object.Tag             =   ""
             Object.ToolTipText     =   "Empresa Atual"
          EndProperty
@@ -175,8 +167,6 @@ Begin VB.MDIForm MdiPrincipal
             Alignment       =   1
             Object.Width           =   2822
             MinWidth        =   2822
-            TextSave        =   ""
-            Key             =   ""
             Object.Tag             =   ""
             Object.ToolTipText     =   "Informações sobre o Banco de Dados"
          EndProperty
@@ -187,7 +177,6 @@ Begin VB.MDIForm MdiPrincipal
             Object.Width           =   970
             MinWidth        =   970
             TextSave        =   "CAPS"
-            Key             =   ""
             Object.Tag             =   ""
             Object.ToolTipText     =   "Caps Lock"
          EndProperty
@@ -197,7 +186,6 @@ Begin VB.MDIForm MdiPrincipal
             Object.Width           =   882
             MinWidth        =   882
             TextSave        =   "NUM"
-            Key             =   ""
             Object.Tag             =   ""
             Object.ToolTipText     =   "Num Lock"
          EndProperty
@@ -208,14 +196,12 @@ Begin VB.MDIForm MdiPrincipal
             Object.Width           =   882
             MinWidth        =   882
             TextSave        =   "INS"
-            Key             =   ""
             Object.Tag             =   ""
             Object.ToolTipText     =   "Modo Insert"
          EndProperty
          BeginProperty Panel7 {0713E89F-850A-101B-AFC0-4210102A8DA7} 
             Object.Width           =   3528
             MinWidth        =   3528
-            Key             =   ""
             Object.Tag             =   ""
             Object.ToolTipText     =   "Usuário Atual"
          EndProperty
@@ -244,7 +230,6 @@ Begin VB.MDIForm MdiPrincipal
       BeginProperty Panels {0713E89E-850A-101B-AFC0-4210102A8DA7} 
          NumPanels       =   1
          BeginProperty Panel1 {0713E89F-850A-101B-AFC0-4210102A8DA7} 
-            Key             =   ""
             Object.Tag             =   ""
          EndProperty
       EndProperty
