@@ -133,7 +133,9 @@ Private Sub cmdImprimir_Click()
   Imprimir_Formulario edtPedido.Text
 End Sub
 
-Sub Imprimir_Formulario(XLI_CodPedido As Integer)
+' Alterado de Integer para Long em 08/06/2022
+' -------------------------------------------
+Sub Imprimir_Formulario(XLI_CodPedido As Long)
     Dim XLO_RSForn As ADODB.Recordset, XLO_MARGEM As ADODB.Recordset
     Dim CodFornecedor As Integer
       

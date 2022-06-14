@@ -587,8 +587,8 @@ Sub subTelaValoresGlobais(GuardaOUPegaValores As String)
 End Sub
 'Combo de localização
 Private Sub cboLocalizar_Click(Area As Integer)
-    If Area = 2 And CboLocalizar.Text <> "" Then
-        Adodc1.Recordset.Bookmark = CboLocalizar.SelectedItem
+    If Area = 2 And cboLocalizar.Text <> "" Then
+        Adodc1.Recordset.Bookmark = cboLocalizar.SelectedItem
     End If
 End Sub
 'Exclusão de regsitro
@@ -703,8 +703,8 @@ Private Sub CmdReabrir_Click()
     End If
     
     subrecarregadadosNV Adodc1, "", FRM_ORDEM, "", FRM_FILTROATUAL
-    CboLocalizar.BoundText = Chave
-    If Not IsNull(CboLocalizar.SelectedItem) Then Adodc1.Recordset.Bookmark = CboLocalizar.SelectedItem
+    cboLocalizar.BoundText = Chave
+    If Not IsNull(cboLocalizar.SelectedItem) Then Adodc1.Recordset.Bookmark = cboLocalizar.SelectedItem
     TDBGrid1.SetFocus
 End Sub
 
@@ -747,8 +747,8 @@ Private Sub CmdRecebimento_Click()
     TelaRecebimentoAF.Show 1
     MdiPrincipal.MousePointer = vbDefault
     subrecarregadadosNV Adodc1, "", FRM_ORDEM, "", FRM_FILTROATUAL
-    CboLocalizar.BoundText = Chave
-    If Not IsNull(CboLocalizar.SelectedItem) Then Adodc1.Recordset.Bookmark = CboLocalizar.SelectedItem
+    cboLocalizar.BoundText = Chave
+    If Not IsNull(cboLocalizar.SelectedItem) Then Adodc1.Recordset.Bookmark = cboLocalizar.SelectedItem
     subHabilitaBotoes
     TDBGrid1.SetFocus
 End Sub
@@ -808,7 +808,7 @@ Private Sub subHabilitaBotoes()
        CmdRecebimento.Enabled = True
     End If
         cmdFormulario.Enabled = True
-        Cmdimprimir.Enabled = True
+        CmdImprimir.Enabled = True
         CmdOrdem.Enabled = True
         CmdRecebimento.Enabled = True
     Else
@@ -816,7 +816,7 @@ Private Sub subHabilitaBotoes()
         CmdExcluir.Enabled = False
         If PCliente <> "RJ" Then CmdRecebimento.Enabled = False
         cmdFormulario.Enabled = False
-        Cmdimprimir.Enabled = False
+        CmdImprimir.Enabled = False
         CmdOrdem.Enabled = False
     End If
     CmdSair.Enabled = True
@@ -838,8 +838,8 @@ Private Sub CmdOrdem_Click()
     subTelaValoresGlobais "G"
     subHabilitaBotoes
     lblLocalizar.Caption = "Localizar " & xLocalDescricao & ":"
-    CboLocalizar.ListField = xLocalCampo
-    CboLocalizar.Text = ""
+    cboLocalizar.ListField = xLocalCampo
+    cboLocalizar.Text = ""
     TDBGrid1.SetFocus
 End Sub
 
@@ -856,7 +856,7 @@ Private Sub CmdInserir_Click()
     
     Chave = -1
     XInserir = "I"
-    CboLocalizar.Text = ""
+    cboLocalizar.Text = ""
     subDesabilitaBotoes
     MdiPrincipal.MousePointer = vbHourglass
     FrmAF.Show 1
@@ -864,8 +864,8 @@ Private Sub CmdInserir_Click()
     If Chave <> -1 Then
         FRM_QUANTID = funOperacaoQuantid("+")
         subrecarregadadosNV Adodc1, "", FRM_ORDEM, "", FRM_FILTROATUAL
-        CboLocalizar.BoundText = Chave
-        If Not IsNull(CboLocalizar.SelectedItem) Then Adodc1.Recordset.Bookmark = CboLocalizar.SelectedItem
+        cboLocalizar.BoundText = Chave
+        If Not IsNull(cboLocalizar.SelectedItem) Then Adodc1.Recordset.Bookmark = cboLocalizar.SelectedItem
     End If
     subHabilitaBotoes
     TDBGrid1.SetFocus
@@ -879,7 +879,7 @@ Private Sub subDesabilitaBotoes()
     CmdRecebimento.Enabled = False
     CmdSair.Enabled = False
     cmdFormulario.Enabled = False
-    Cmdimprimir.Enabled = False
+    CmdImprimir.Enabled = False
     CmdOrdem.Enabled = False
 End Sub
 
@@ -901,8 +901,8 @@ Private Sub CmdAlterar_Click()
   MdiPrincipal.MousePointer = vbDefault
   If XGB_RESPOSTA Then
     subrecarregadadosNV Adodc1, "", FRM_ORDEM, "", FRM_FILTROATUAL
-    CboLocalizar.BoundText = Chave
-    If Not IsNull(CboLocalizar.SelectedItem) Then Adodc1.Recordset.Bookmark = CboLocalizar.SelectedItem
+    cboLocalizar.BoundText = Chave
+    If Not IsNull(cboLocalizar.SelectedItem) Then Adodc1.Recordset.Bookmark = cboLocalizar.SelectedItem
   End If
   subHabilitaBotoes
 End Sub
