@@ -2317,8 +2317,16 @@ End Sub
 'alimenta o grid de itens
 Sub subAlimentaGrid(XLV_CODIGO As Variant)
     Dim XLT_SQL As String
+    
     'XLT_SQL = "SELECT ItensSolicitacoes.*, Materiais.mate_tx_NomeBase, ControleStatus.cost_tx_Descricao FROM (Materiais INNER JOIN ItensSolicitacoes ON Materiais.mate_cd_Reduzido = ItensSolicitacoes.mate_cd_Reduzido) LEFT JOIN ControleStatus ON ItensSolicitacoes.itso_tx_Status = ControleStatus.cost_cd_Codigo WHERE pedi_cd_Pedido = " & CStr(XLV_CODIGO) & " ORDER BY mate_tx_NomeBase"
-    XLT_SQL = "SELECT ItensSolicitacoes.*, Materiais.mate_tx_NomeBase, ControleStatus.cost_tx_Descricao, cofo_me_Justificativa FROM (Materiais INNER JOIN ItensSolicitacoes ON Materiais.mate_cd_Reduzido = ItensSolicitacoes.mate_cd_Reduzido) LEFT JOIN ControleStatus ON ItensSolicitacoes.itso_tx_Status = ControleStatus.cost_cd_Codigo INNER JOIN CotacoesFornecedores ON CotacoesFornecedores.pedi_cd_Pedido = ItensSolicitacoes.pedi_cd_Pedido AND CotacoesFornecedores.mate_cd_Reduzido = ItensSolicitacoes.mate_cd_Reduzido WHERE ItensSolicitacoes.pedi_cd_Pedido = " & CStr(XLV_CODIGO) & " ORDER BY mate_tx_NomeBase"
+    
+    ' Alterado em 14/06/2022 - Paulo Garcia
+    ' Retornado o SQL anterior, descartando o JOIN com a tabela de cotações, substituindo o campo cofo_me_Justificativa por ''
+    ' -----------------------------------------------------------------------
+    'XLT_SQL = "SELECT ItensSolicitacoes.*, Materiais.mate_tx_NomeBase, ControleStatus.cost_tx_Descricao, cofo_me_Justificativa FROM (Materiais INNER JOIN ItensSolicitacoes ON Materiais.mate_cd_Reduzido = ItensSolicitacoes.mate_cd_Reduzido) LEFT JOIN ControleStatus ON ItensSolicitacoes.itso_tx_Status = ControleStatus.cost_cd_Codigo INNER JOIN CotacoesFornecedores ON CotacoesFornecedores.pedi_cd_Pedido = ItensSolicitacoes.pedi_cd_Pedido AND CotacoesFornecedores.mate_cd_Reduzido = ItensSolicitacoes.mate_cd_Reduzido WHERE ItensSolicitacoes.pedi_cd_Pedido = " & CStr(XLV_CODIGO) & " ORDER BY mate_tx_NomeBase"
+    
+    XLT_SQL = "SELECT ItensSolicitacoes.*, Materiais.mate_tx_NomeBase, ControleStatus.cost_tx_Descricao, '' AS cofo_me_Justificativa FROM (Materiais INNER JOIN ItensSolicitacoes ON Materiais.mate_cd_Reduzido = ItensSolicitacoes.mate_cd_Reduzido) LEFT JOIN ControleStatus ON ItensSolicitacoes.itso_tx_Status = ControleStatus.cost_cd_Codigo WHERE pedi_cd_Pedido = " & CStr(XLV_CODIGO) & " ORDER BY mate_tx_NomeBase"
+    
     subCarregaVetor XLT_SQL, Array("mate_tx_nomebase", "soli_cd_codigo", "unfo_cd_UnidadeFornecimento", _
                                          "itso_nr_Quantidade", "cofo_me_Justificativa", "", "cost_tx_Descricao", "mate_cd_reduzido"), _
                     VFV_ITENS, FrmPedidos.TDBGrid1
@@ -2693,7 +2701,7 @@ Private Sub CmdGravaCotacao_Click()
             XLO_CHECK.AddNew
             XLO_CHECK!mate_cd_Reduzido = CLng(GrdCotacao.Columns("CodReduzido"))
             XLO_CHECK!pedi_cd_Pedido = Chave
-            XLO_CHECK!focl_cd_FornCli = CLng(XLT_CODFORNECEDOR)
+            XLO_CHECK!focl_cd_forncli = CLng(XLT_CODFORNECEDOR)
        End If
        XLO_CHECK!cofo_vl_valor = CSng(GrdCotacao.Columns("Preço Unitário"))
        XLO_CHECK!cofo_nr_PrazoEntrega = CLng(GrdCotacao.Columns("Prazo Entrega"))
@@ -2845,10 +2853,15 @@ Private Sub CmdInserirPendentes_Click()
         If GrdPendentes.Columns("Incluir ?").Value = "S" Then
             'Checar se já foi inserido no grid
             If Not funAchouNoGridItens(GrdPendentes.Columns("Solicitação"), GrdPendentes.Columns("CodReduzido")) Then
+            
+                ' Alterado em 14/06/2022 - Paulo Garcia
+                ' Inserção de um conteúdo vazio para a coluna "Justificativa" no Grid TDBGrid1 alterado anteriormente (???)
+                ' --------------------------------------------------------------------------------------------------------
                 subInsereRegistroVetor Array(GrdPendentes.Columns("Material").Text, GrdPendentes.Columns("Solicitação"), _
-                                   GrdPendentes.Columns("Unidade"), GrdPendentes.Columns("Quantidade"), "I", "", _
+                                   GrdPendentes.Columns("Unidade"), GrdPendentes.Columns("Quantidade"), "", "I", "", _
                                    GrdPendentes.Columns("CodReduzido")), _
                                VFV_ITENS, TDBGrid1
+                               
             End If
         End If
         GrdPendentes.MoveNext
