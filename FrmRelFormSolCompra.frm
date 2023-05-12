@@ -162,7 +162,7 @@ Private Sub cboDescricao_Change()
   End If
 End Sub
 
-Private Sub cmdCancelar_Click()
+Private Sub CmdCancelar_Click()
   Unload Me
 End Sub
 
@@ -176,7 +176,9 @@ Private Sub cmdImprimir_Click()
   subImprimirFormSolicitacao cboDescricao.BoundText
 End Sub
 
-Sub subImprimirFormSolicitacao(XLI_CODSOLICITACAO As Integer)
+' Alterado de Integer para Long em 12/05/2023
+' -------------------------------------------
+Sub subImprimirFormSolicitacao(XLI_CODSOLICITACAO As Long)
   'Prepara o recordset do relatorio
   Set XGO_RSCABECALHO = Conexao.Execute("SELECT * FROM Empresas")
   Set XGO_RSRELATORIO = Conexao.Execute("SELECT * FROM ConsCOMFrmSolicitacoes WHERE Soli_cd_codigo = " & XLI_CODSOLICITACAO)

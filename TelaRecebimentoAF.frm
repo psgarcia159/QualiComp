@@ -139,7 +139,7 @@ Begin VB.Form TelaRecebimentoAF
       Splits(0)._ColumnProps(2)=   "Column(0).DividerColor=0"
       Splits(0)._ColumnProps(3)=   "Column(0)._WidthInPix=4974"
       Splits(0)._ColumnProps(4)=   "Column(0)._EditAlways=0"
-      Splits(0)._ColumnProps(5)=   "Column(0)._ColStyle=74256"
+      Splits(0)._ColumnProps(5)=   "Column(0)._ColStyle=1057296"
       Splits(0)._ColumnProps(6)=   "Column(0).WrapText=1"
       Splits(0)._ColumnProps(7)=   "Column(0).FetchStyle=1"
       Splits(0)._ColumnProps(8)=   "Column(0).AllowFocus=0"
@@ -148,7 +148,7 @@ Begin VB.Form TelaRecebimentoAF
       Splits(0)._ColumnProps(11)=   "Column(1).DividerColor=0"
       Splits(0)._ColumnProps(12)=   "Column(1)._WidthInPix=1773"
       Splits(0)._ColumnProps(13)=   "Column(1)._EditAlways=0"
-      Splits(0)._ColumnProps(14)=   "Column(1)._ColStyle=74258"
+      Splits(0)._ColumnProps(14)=   "Column(1)._ColStyle=1057298"
       Splits(0)._ColumnProps(15)=   "Column(1).WrapText=1"
       Splits(0)._ColumnProps(16)=   "Column(1).FetchStyle=1"
       Splits(0)._ColumnProps(17)=   "Column(1).AllowFocus=0"
@@ -157,7 +157,7 @@ Begin VB.Form TelaRecebimentoAF
       Splits(0)._ColumnProps(20)=   "Column(2).DividerColor=0"
       Splits(0)._ColumnProps(21)=   "Column(2)._WidthInPix=1693"
       Splits(0)._ColumnProps(22)=   "Column(2)._EditAlways=0"
-      Splits(0)._ColumnProps(23)=   "Column(2)._ColStyle=74256"
+      Splits(0)._ColumnProps(23)=   "Column(2)._ColStyle=1057296"
       Splits(0)._ColumnProps(24)=   "Column(2).WrapText=1"
       Splits(0)._ColumnProps(25)=   "Column(2).AllowFocus=0"
       Splits(0)._ColumnProps(26)=   "Column(2).Order=3"
@@ -165,7 +165,7 @@ Begin VB.Form TelaRecebimentoAF
       Splits(0)._ColumnProps(28)=   "Column(3).DividerColor=0"
       Splits(0)._ColumnProps(29)=   "Column(3)._WidthInPix=873"
       Splits(0)._ColumnProps(30)=   "Column(3)._EditAlways=0"
-      Splits(0)._ColumnProps(31)=   "Column(3)._ColStyle=74257"
+      Splits(0)._ColumnProps(31)=   "Column(3)._ColStyle=1057297"
       Splits(0)._ColumnProps(32)=   "Column(3).WrapText=1"
       Splits(0)._ColumnProps(33)=   "Column(3).AllowFocus=0"
       Splits(0)._ColumnProps(34)=   "Column(3).Order=4"
@@ -173,7 +173,7 @@ Begin VB.Form TelaRecebimentoAF
       Splits(0)._ColumnProps(36)=   "Column(4).DividerColor=0"
       Splits(0)._ColumnProps(37)=   "Column(4)._WidthInPix=1799"
       Splits(0)._ColumnProps(38)=   "Column(4)._EditAlways=0"
-      Splits(0)._ColumnProps(39)=   "Column(4)._ColStyle=74258"
+      Splits(0)._ColumnProps(39)=   "Column(4)._ColStyle=1057298"
       Splits(0)._ColumnProps(40)=   "Column(4).WrapText=1"
       Splits(0)._ColumnProps(41)=   "Column(4).AllowFocus=0"
       Splits(0)._ColumnProps(42)=   "Column(4).Order=5"
@@ -181,7 +181,7 @@ Begin VB.Form TelaRecebimentoAF
       Splits(0)._ColumnProps(44)=   "Column(5).DividerColor=0"
       Splits(0)._ColumnProps(45)=   "Column(5)._WidthInPix=1826"
       Splits(0)._ColumnProps(46)=   "Column(5)._EditAlways=0"
-      Splits(0)._ColumnProps(47)=   "Column(5)._ColStyle=74258"
+      Splits(0)._ColumnProps(47)=   "Column(5)._ColStyle=1057298"
       Splits(0)._ColumnProps(48)=   "Column(5).WrapText=1"
       Splits(0)._ColumnProps(49)=   "Column(5).AllowFocus=0"
       Splits(0)._ColumnProps(50)=   "Column(5).Order=6"
@@ -189,14 +189,14 @@ Begin VB.Form TelaRecebimentoAF
       Splits(0)._ColumnProps(52)=   "Column(6).DividerColor=0"
       Splits(0)._ColumnProps(53)=   "Column(6)._WidthInPix=1799"
       Splits(0)._ColumnProps(54)=   "Column(6)._EditAlways=0"
-      Splits(0)._ColumnProps(55)=   "Column(6)._ColStyle=66066"
+      Splits(0)._ColumnProps(55)=   "Column(6)._ColStyle=1049106"
       Splits(0)._ColumnProps(56)=   "Column(6).WrapText=1"
       Splits(0)._ColumnProps(57)=   "Column(6).Order=7"
       Splits(0)._ColumnProps(58)=   "Column(7).Width=2725"
       Splits(0)._ColumnProps(59)=   "Column(7).DividerColor=0"
       Splits(0)._ColumnProps(60)=   "Column(7)._WidthInPix=2646"
       Splits(0)._ColumnProps(61)=   "Column(7)._EditAlways=0"
-      Splits(0)._ColumnProps(62)=   "Column(7)._ColStyle=66064"
+      Splits(0)._ColumnProps(62)=   "Column(7)._ColStyle=1049104"
       Splits(0)._ColumnProps(63)=   "Column(7).Visible=0"
       Splits(0)._ColumnProps(64)=   "Column(7).WrapText=1"
       Splits(0)._ColumnProps(65)=   "Column(7).Order=8"
@@ -204,7 +204,7 @@ Begin VB.Form TelaRecebimentoAF
       Splits(0)._ColumnProps(67)=   "Column(8).DividerColor=0"
       Splits(0)._ColumnProps(68)=   "Column(8)._WidthInPix=2646"
       Splits(0)._ColumnProps(69)=   "Column(8)._EditAlways=0"
-      Splits(0)._ColumnProps(70)=   "Column(8)._ColStyle=66064"
+      Splits(0)._ColumnProps(70)=   "Column(8)._ColStyle=1049104"
       Splits(0)._ColumnProps(71)=   "Column(8).Visible=0"
       Splits(0)._ColumnProps(72)=   "Column(8).WrapText=1"
       Splits(0)._ColumnProps(73)=   "Column(8).Order=9"
@@ -396,7 +396,7 @@ Begin VB.Form TelaRecebimentoAF
          _ExtentX        =   2725
          _ExtentY        =   582
          _Version        =   393216
-         Format          =   98041857
+         Format          =   42926081
          CurrentDate     =   37434.7370601852
       End
       Begin MSDataListLib.DataCombo CboNF 
@@ -934,7 +934,8 @@ Private Sub Form_Load()
     TelaRecebimentoAF.Left = Int(ResolucaoX - TelaRecebimentoAF.Width) / 2
     
     'subConectarControleDadosNV DatCboFornecedor, "SELECT AutorizacoesFornecimentos.*, FornClientes.focl_tx_RazaoSocial, (focl_tx_RazaoSocial + ' (' + str(aufo_cd_Codigo) + ')' ) as COMBOFornecedor FROM FornClientes INNER JOIN AutorizacoesFornecimentos ON FornClientes.focl_cd_FornCli = AutorizacoesFornecimentos.focl_cd_FornCli WHERE aufo_dt_Fechamento is null ORDER BY focl_tx_RazaoSocial, aufo_cd_Codigo", Estatico
-    subConectarControleDadosNV DatCboFornecedor, "SELECT AutorizacoesFornecimentos.*, FornClientes.focl_tx_RazaoSocial, (focl_tx_RazaoSocial + ' (' + str(aufo_cd_Codigo) + ')' ) as COMBOFornecedor FROM FornClientes INNER JOIN AutorizacoesFornecimentos ON FornClientes.focl_cd_FornCli = AutorizacoesFornecimentos.focl_cd_FornCli WHERE aufo_cd_Codigo = " & CInt(TelaAF.Adodc1.Recordset.Fields("aufo_cd_Codigo")) & " ORDER BY focl_tx_RazaoSocial, aufo_cd_Codigo", Estatico
+    'subConectarControleDadosNV DatCboFornecedor, "SELECT AutorizacoesFornecimentos.*, FornClientes.focl_tx_RazaoSocial, (focl_tx_RazaoSocial + ' (' + str(aufo_cd_Codigo) + ')' ) as COMBOFornecedor FROM FornClientes INNER JOIN AutorizacoesFornecimentos ON FornClientes.focl_cd_FornCli = AutorizacoesFornecimentos.focl_cd_FornCli WHERE aufo_cd_Codigo = " & CInt(TelaAF.Adodc1.Recordset.Fields("aufo_cd_Codigo")) & " ORDER BY focl_tx_RazaoSocial, aufo_cd_Codigo", Estatico
+    subConectarControleDadosNV DatCboFornecedor, "SELECT AutorizacoesFornecimentos.*, FornClientes.focl_tx_RazaoSocial, (focl_tx_RazaoSocial + ' (' + str(aufo_cd_Codigo) + ')' ) as COMBOFornecedor FROM FornClientes INNER JOIN AutorizacoesFornecimentos ON FornClientes.focl_cd_FornCli = AutorizacoesFornecimentos.focl_cd_FornCli WHERE aufo_cd_Codigo = " & CLng(TelaAF.Adodc1.Recordset.Fields("aufo_cd_Codigo")) & " ORDER BY focl_tx_RazaoSocial, aufo_cd_Codigo", Estatico
     
     TxtAF.Text = TelaAF.Adodc1.Recordset.Fields("aufo_cd_Codigo")
     CboFornecedor.BoundText = TxtAF.Text
