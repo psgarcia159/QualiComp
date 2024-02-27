@@ -1,8 +1,8 @@
 VERSION 5.00
-Object = "{F9043C88-F6F2-101A-A3C9-08002B2F49FB}#1.2#0"; "comdlg32.ocx"
-Object = "{6B7E6392-850A-101B-AFC0-4210102A8DA7}#1.3#0"; "comctl32.ocx"
+Object = "{F9043C88-F6F2-101A-A3C9-08002B2F49FB}#1.2#0"; "COMDLG32.OCX"
+Object = "{6B7E6392-850A-101B-AFC0-4210102A8DA7}#1.3#0"; "COMCTL32.OCX"
 Object = "{0BA686C6-F7D3-101A-993E-0000C0EF6F5E}#1.0#0"; "THREED32.OCX"
-Object = "{6FBA474E-43AC-11CE-9A0E-00AA0062BB4C}#1.0#0"; "sysinfo.ocx"
+Object = "{6FBA474E-43AC-11CE-9A0E-00AA0062BB4C}#1.0#0"; "SYSINFO.OCX"
 Begin VB.MDIForm MdiPrincipal 
    BackColor       =   &H00C0C0C0&
    Caption         =   "QualiCont"
@@ -203,6 +203,7 @@ Begin VB.MDIForm MdiPrincipal
          BeginProperty Panel6 {0713E89F-850A-101B-AFC0-4210102A8DA7} 
             Style           =   2
             Alignment       =   1
+            Enabled         =   0   'False
             Object.Width           =   882
             MinWidth        =   882
             TextSave        =   "NUM"
@@ -422,6 +423,12 @@ Begin VB.MDIForm MdiPrincipal
       End
       Begin VB.Menu mniSpedContabil 
          Caption         =   "SPED Contábil"
+      End
+      Begin VB.Menu LineSeparator01 
+         Caption         =   "-"
+      End
+      Begin VB.Menu MnuExpDIRF 
+         Caption         =   "Exportação da &DIRF"
       End
       Begin VB.Menu mniSep999 
          Caption         =   "-"
@@ -775,6 +782,13 @@ Private Sub MnuConSenhas_Click()
   MdiPrincipal.MousePointer = vbHourglass
   TelaOperador.Show 1
   MdiPrincipal.MousePointer = vbDefault
+End Sub
+
+Private Sub MnuExpDIRF_Click()
+    FrmExpDIRF.Show
+    If FunLocalizaJanelasAtivas("FrmExpDIRF") <> -1 Then
+        FrmExpDIRF.SetFocus
+    End If
 End Sub
 
 Private Sub MnuFinalizar_Click()
