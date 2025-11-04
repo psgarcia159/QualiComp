@@ -333,7 +333,7 @@ Begin VB.Form FrmExpDIRF
             _ExtentY        =   556
             _Version        =   393216
             CustomFormat    =   "yyyy"
-            Format          =   85786627
+            Format          =   84869123
             CurrentDate     =   38393.4142476852
          End
          Begin VB.Label LblAno 
@@ -367,7 +367,7 @@ Begin VB.Form FrmExpDIRF
          _Version        =   393216
          Enabled         =   0   'False
          DateIsNull      =   -1  'True
-         Format          =   85786625
+         Format          =   84869121
          CurrentDate     =   37460
       End
       Begin VB.Label lblNaturezaDeclarante 
@@ -536,6 +536,7 @@ Private Sub CmdExportar_Click()
     '"T17BS45" & "|" Layout 2019
     '"AT65HD8" & "|" Layout 2020
     '"B3VH8RQ" & "|" Layout 2024
+    '"R6GP3ZA" & "|" Layout 2025
     
     XLT_TEXTO = _
         "Dirf" & "|" & _
@@ -543,7 +544,7 @@ Private Sub CmdExportar_Click()
         Trim(Year(dtpInicio.Value)) & "|" & _
         XLT_TIPODECLARACAO & "|" & _
         XLT_RECIBOORIGINAL & "|" & _
-        "B3VH8RQ" & "|"
+        "R6GP3ZA" & "|"
         
     Print #1, funTiraAcentoDirf(XLT_TEXTO, True)
     '24.1 Registro de informação da declaração (identificador Dirf) - FIM
