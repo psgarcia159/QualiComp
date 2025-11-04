@@ -1,9 +1,9 @@
 VERSION 5.00
-Object = "{F9043C88-F6F2-101A-A3C9-08002B2F49FB}#1.2#0"; "comdlg32.ocx"
+Object = "{F9043C88-F6F2-101A-A3C9-08002B2F49FB}#1.2#0"; "COMDLG32.OCX"
 Object = "{0BA686C6-F7D3-101A-993E-0000C0EF6F5E}#1.0#0"; "THREED32.OCX"
-Object = "{67397AA1-7FB1-11D0-B148-00A0C922E820}#6.0#0"; "msadodc.ocx"
-Object = "{F0D2F211-CCB0-11D0-A316-00AA00688B10}#1.0#0"; "msdatlst.ocx"
-Object = "{C932BA88-4374-101B-A56C-00AA003668DC}#1.1#0"; "msmask32.ocx"
+Object = "{67397AA1-7FB1-11D0-B148-00A0C922E820}#6.0#0"; "MSADODC.OCX"
+Object = "{F0D2F211-CCB0-11D0-A316-00AA00688B10}#1.0#0"; "MSDATLST.OCX"
+Object = "{C932BA88-4374-101B-A56C-00AA003668DC}#1.1#0"; "MSMASK32.OCX"
 Object = "{DEF7CADD-83C0-11D0-A0F1-00A024703500}#7.0#0"; "todg7.ocx"
 Begin VB.Form TelaCategorias 
    Caption         =   "Tabela de Categorias"
@@ -1013,7 +1013,7 @@ Private Sub subDesabilitaBotoes()
     CmdInserir.Enabled = False
     CmdAlterar.Enabled = False
     CmdExcluir.Enabled = False
-    cmdImprimir.Enabled = False
+    CmdImprimir.Enabled = False
     TDBGrid1.Enabled = False
     CmdOrdem.Enabled = False
     CmdSair.Enabled = False
@@ -1367,7 +1367,7 @@ Private Sub CmdImportar_Click()
             XLO_EXISTE!cate_tx_UnOrcado = Left(XLT_UNIDADE, 2)
             
             XLO_EXISTE.Update
-            XLL_CODCATEGORIA = XLO_EXISTE!cate_cd_categoria
+            XLL_CODCATEGORIA = XLO_EXISTE!cate_cd_Categoria
             XLO_EXISTE.Close
             
             'Grava Plano de contas por categoria por empresa
@@ -1389,7 +1389,7 @@ Private Sub CmdImportar_Click()
                 XLO_EXISTE.AddNew
                 XLO_EXISTE!mate_cd_Estoque = XLT_ULTCODEST
                 'XLO_EXISTE!mate_nr_digito = XLL_CODCATEGORIA
-                XLO_EXISTE!cate_cd_categoria = XLL_CODCATEGORIA
+                XLO_EXISTE!cate_cd_Categoria = XLL_CODCATEGORIA
                 XLO_EXISTE!mate_tx_NomeBase = XLT_DESCRICAO
                 XLO_EXISTE!mate_tx_NomeGenerico = XLT_DESCRICAO
                 XLO_EXISTE!mate_tx_descricao = XLT_DESCRICAO
@@ -1476,7 +1476,7 @@ Private Sub CmdQD_Click()
     'Criar CategoriasPlanoContas para todas as empresas criadas
     SubQOpenRecordset XLO_EXISTE, "SELECT * FROM Categorias", Estatico
     Do While Not XLO_EXISTE.EOF
-        XLL_CODCATEGORIA = XLO_EXISTE!cate_cd_categoria
+        XLL_CODCATEGORIA = XLO_EXISTE!cate_cd_Categoria
         XGT_SQL = "INSERT INTO CategoriaPlanoContas ( " & _
                        "cate_cd_categoria, " & _
                        "empr_cd_empresa) " & _
@@ -1501,7 +1501,7 @@ Private Sub CmdQD_Click()
         Conexao.Execute XGT_SQL
         'Atualizar último código de estoque na tabela de CATEGORIAS
         XGT_SQL = "UPDATE Categorias SET cate_cd_UltCodEstoque =" & XLT_CODESTMATERIAL & _
-                  " WHERE cate_cd_categoria = " & CStr(XLO_EXISTE!cate_cd_categoria)
+                  " WHERE cate_cd_categoria = " & CStr(XLO_EXISTE!cate_cd_Categoria)
         Conexao.Execute XGT_SQL
         'Atualizar Saldo dos Materias para os centro de resultados que controlam estoque
 '        XGT_SQL = "INSERT INTO SaldoMateriais ( " & _
@@ -1852,14 +1852,14 @@ Private Sub subHabilitaBotoes()
         CmdExcluir.Enabled = True
         CmdRemoverFiltro.Enabled = True
         CmdOrdem.Enabled = True
-        cmdImprimir.Enabled = True
+        CmdImprimir.Enabled = True
         cboLocalizar.Enabled = True
     Else
         CmdAlterar.Enabled = False
         CmdExcluir.Enabled = False
         CmdRemoverFiltro.Enabled = False
         CmdOrdem.Enabled = False
-        cmdImprimir.Enabled = False
+        CmdImprimir.Enabled = False
         cboLocalizar.Enabled = False
     End If
     
